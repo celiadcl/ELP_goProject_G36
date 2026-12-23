@@ -1,5 +1,4 @@
-package imgproc
-
+package filters
 import "sync"
 
 // ParallelRows découpe les h lignes en `workers` bandes

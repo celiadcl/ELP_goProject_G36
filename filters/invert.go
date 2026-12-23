@@ -1,4 +1,4 @@
-package imgproc
+package filters
 
 // Invert crée le négatif de l'image (255 - v), en parallèle.
 func Invert(src *Gray, workers int) *Gray {
